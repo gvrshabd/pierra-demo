@@ -21,5 +21,5 @@ Drop these files over the repo (index.html, img/, robots.txt are the whole site)
 - English: "The doctor takes care of every case herself" assumed the doctor's gender; now "the doctor sees every case personally".
 - The doctor section is white so it doesn't merge with the pink finder band.
 
-## Still needed from the clinic
-- Doctor's name and photo (the "P" placeholders).
+## Doctor
+- Dr. Priya's photo (cropped from the clinic's own promo image, without its text) and name (คุณหมอปรียา) replace the "P" placeholders.
