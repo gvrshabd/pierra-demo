@@ -448,7 +448,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     steps[1].classList.toggle('on', selC.size > 0);
     steps[2].classList.toggle('on', chosen.length > 0);
     const all = selC.size === TILES.length;
-    fmore.innerHTML = all ? S('ล้างที่เลือกทั้งหมด', 'Clear all') : S(`ดูบริการทั้งหมด ${T.length} รายการ`, `Show all ${T.length} treatments`);
+    fmore.innerHTML = all ? S('ล้างที่เลือกทั้งหมด', 'Clear all') : S('เลือกทั้งหมด', 'Select all');
     renderPlan();
   };
 
