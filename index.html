@@ -154,6 +154,15 @@ body.planon{padding-bottom:calc(150px + env(safe-area-inset-bottom,0px))}
 .steps li::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--mint);color:#2b6b58;display:grid;place-items:center;font-weight:600;font-size:18px}
 .steps b{display:block;font-size:17px}
 .steps span{color:var(--soft);font-size:15px}
+.contact{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.contact li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:14px;align-items:center}
+.ci{width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+.ci svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ci.line{background:var(--line);color:#fff}.ci.line svg path:first-child{fill:currentColor;stroke:none}.ci.line svg path+path{stroke:var(--line)}
+.ci.tel{background:var(--mint);color:#2b6b58}
+.ci.gw{background:var(--blush);color:var(--pinkdk)}
+.contact b{display:block;font-size:17px;line-height:1.3}
+.contact a{display:inline-flex;align-items:center;min-height:32px;color:var(--pinkdk);font-weight:500;font-size:15.5px;text-underline-offset:3px}
 .doc2{background:var(--blush);border-radius:24px;padding:22px;display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;align-items:center}
 .doc2 img{width:150px;height:188px;border-radius:16px;object-fit:cover;object-position:50% 50%}
 .doc2 h3{font-size:21px}
@@ -268,12 +277,12 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-betw
     </div>
   </div>
   <div>
-    <div class="sec-h"><h2><span class="th">นัดหมายได้ 3 ทาง</span><span class="en">Three ways to book</span></h2></div>
-    <ol class="steps">
-      <li><div><b><span class="th">ไลน์ @pierraskincare</span><span class="en">LINE @pierraskincare</span></b><span><a href="https://line.me/R/ti/p/%40pierraskincare"><span class="th">แอดไลน์คลินิก</span><span class="en">Add the clinic on LINE</span></a></span></div></li>
-      <li><div><b><span class="th">โทร 084 451 8249</span><span class="en">Call 084 451 8249</span></b><span><a href="tel:+66844518249"><span class="th">โทรหาคลินิก</span><span class="en">Call the clinic</span></a></span></div></li>
-      <li><div><b><span class="th">ซื้อคูปองบน GoWabi</span><span class="en">Buy a voucher on GoWabi</span></b><span><span class="th">แล้วโทรนัดวันเข้ารับบริการกับคลินิก</span><span class="en">then call the clinic to book your date</span> · <a href="https://www.gowabi.com/th/provider/pierra-clinic">GoWabi</a></span></div></li>
-    </ol>
+    <div class="sec-h"><h2><span class="th">ติดต่อเรา</span><span class="en">Contact</span></h2></div>
+    <ul class="contact">
+      <li><span class="ci line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4C7 4 3 7.2 3 11.2c0 2.3 1.3 4.3 3.4 5.6-.2 1.1-.8 2.3-1.6 3.2 1.9-.1 3.6-.9 4.8-1.9.8.2 1.6.3 2.4.3 5 0 9-3.2 9-7.2S17 4 12 4z"/><path d="M8.5 11.3h.01M12 11.3h.01M15.5 11.3h.01" stroke-width="2.6"/></svg></span><div><b>LINE</b><a href="https://line.me/R/ti/p/%40pierraskincare">@pierraskincare</a></div></li>
+      <li><span class="ci tel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-2 1.4a11.5 11.5 0 0 0 6.5 6.5l1.4-2 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg></span><div><b><span class="th">โทร</span><span class="en">Phone</span></b><a href="tel:+66844518249">084 451 8249</a></div></li>
+      <li><span class="ci gw"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 8.5V6.8c0-.7.6-1.3 1.3-1.3h14.4c.7 0 1.3.6 1.3 1.3v1.7a2.5 2.5 0 0 0 0 5v1.7c0 .7-.6 1.3-1.3 1.3H4.8c-.7 0-1.3-.6-1.3-1.3v-1.7a2.5 2.5 0 0 0 0-5z"/><path d="M14.5 5.5v13" stroke-dasharray="1.6 2"/></svg></span><div><b>GoWabi</b><a href="https://www.gowabi.com/th/provider/pierra-clinic"><span class="th">ซื้อคูปอง</span><span class="en">Buy vouchers</span></a></div></li>
+    </ul>
   </div>
 </div></section>
 
