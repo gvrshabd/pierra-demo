@@ -22,4 +22,5 @@ Drop these files over the repo (index.html, img/, robots.txt are the whole site)
 - The doctor section is white so it doesn't merge with the pink finder band.
 
 ## Doctor
-- Dr. Priya's photo (cropped from the clinic's own promo image, without its text) and name (คุณหมอปรียา) replace the "P" placeholders.
+- Dr. Priya's photo (cropped from the clinic's own promo image, without its text) and name (คุณหมอปรียา) replace the "P" placeholders (head and shoulders in the round photo, top half in the doctor card).
+- The diploma and Lifestyle Medicine lines are now in Thai in Thai mode: ประกาศนียบัตรด้านตจวิทยาและตจศัลยศาสตร์, ตจวิทยาควบคู่เวชศาสตร์วิถีชีวิต.
