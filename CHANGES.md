@@ -25,5 +25,5 @@ Drop these files over the repo (index.html, img/, robots.txt are the whole site)
 - "นัดหมายได้ 3 ทาง" is now "ติดต่อเรา / Contact": LINE @pierraskincare (link), phone 084 451 8249 (tap to call), GoWabi with a "ซื้อคูปอง / Buy vouchers" link. Simple icons stand in for the LINE and GoWabi logos until we have the official logo files.
 
 ## Doctor
-- Dr. Priya's photo (cropped from the clinic's own promo image, without its text) and name (คุณหมอปรียา) replace the "P" placeholders (head and shoulders in the round photo, top half in the doctor card).
+- Dr. Priya's name (คุณหมอปรียา) replaces "Our doctor". Her photo stays as the "P" placeholder on this public copy until the clinic agrees.
 - The diploma and Lifestyle Medicine lines are now in Thai in Thai mode: ประกาศนียบัตรด้านตจวิทยาและตจศัลยศาสตร์, ตจวิทยาควบคู่เวชศาสตร์วิถีชีวิต.
